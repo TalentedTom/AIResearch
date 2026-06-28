@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-06-28T16:48:00Z",
+  "model": "sample-data",
+  "report_count": 7,
+  "themes": [
+    {
+      "title": "Hyperscaler compute constraints & networking shift",
+      "materiality": "high",
+      "report_ids": [327, 329, 330],
+      "synthesis": "Google's stated inability to meet a large customer's compute requirement [Report 327] is concrete evidence of hyperscaler infrastructure bottlenecks, pushing spend to alternative clouds. Concurrently, Nvidia's Ethernet-switch revenue growth and share capture [Report 330] signals a structural shift in AI networking that pressures incumbent switch pricing. A foundry's glass-substrate supply-chain expansion [Report 329] points to an organic-to-glass transition in advanced packaging.",
+      "companies": [
+        {"ticker": "NVDA", "name": "NVIDIA", "stance": "bullish", "implication": "Switch revenue validates full-stack dominance beyond GPUs.", "why_missed": ""},
+        {"ticker": "AVGO", "name": "Broadcom", "stance": "bearish", "implication": "Ethernet share loss erodes AI-networking pricing power.", "why_missed": "Market focuses on Broadcom's AI chip revenue; switch share loss is a secondary margin driver often overlooked."}
+      ]
+    },
+    {
+      "title": "Memory supercycle: out-year targets keep rising",
+      "materiality": "high",
+      "report_ids": [331, 333],
+      "synthesis": "Management commentary across the memory complex keeps lifting FY2028+ pricing assumptions [Report 331], with HBM4 negotiations cited as the swing factor [Report 333]. The breadcrumb: a CFO framing 2026 output as 'fully sold' implies pricing power the sell-side hasn't modelled.",
+      "companies": [
+        {"ticker": "005930.KS", "name": "Samsung Electronics", "stance": "bullish", "implication": "Breadth + China-default position; FY28 targets raised.", "why_missed": "Conglomerate discount masks DS-division memory leverage."},
+        {"ticker": "MU", "name": "Micron", "stance": "bullish", "implication": "Out-year FY targets lifted on HBM mix.", "why_missed": ""}
+      ]
+    }
+  ]
+}

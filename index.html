@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Research</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#0b1220; --muted:#6b7280; --line:#e5e7eb;
+    --hi:#b91c1c; --med:#b45309; --low:#6b7280;
+    --bull:#047857; --bear:#b91c1c; --neu:#6b7280;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b0f17; --card:#121826; --ink:#e7ebf2; --muted:#94a3b8; --line:#1f2937; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  header{padding:26px 28px 10px}
+  h1{margin:0;font-size:28px;font-weight:800;letter-spacing:-.02em}
+  .meta{color:var(--muted);font-size:13px;margin-top:4px}
+  .rail{display:flex;gap:18px;overflow-x:auto;padding:18px 28px 40px;
+        scroll-snap-type:x proximity}
+  .card{flex:0 0 380px;max-width:380px;background:var(--card);border:1px solid var(--line);
+        border-radius:14px;padding:18px 18px 16px;scroll-snap-align:start;
+        box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .tag{font-size:12px;color:var(--muted);text-transform:lowercase}
+  .tag b{font-weight:700}
+  .mat-high b{color:var(--hi)} .mat-medium b{color:var(--med)} .mat-low b{color:var(--low)}
+  .title{font-size:17px;font-weight:700;margin:8px 0 8px;letter-spacing:-.01em}
+  .synth{font-size:14px;color:var(--ink)}
+  .synth .cite{color:var(--muted);font-size:12px}
+  .co{border-top:1px solid var(--line);padding-top:10px;margin-top:12px;display:grid;gap:9px}
+  .co .row{font-size:13.5px}
+  .co .nm{font-weight:700}
+  .pill{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:6px;
+        vertical-align:middle}
+  .bullish{color:#fff;background:var(--bull)} .bearish{color:#fff;background:var(--bear)}
+  .neutral{color:#fff;background:var(--neu)}
+  .why{color:var(--muted);font-style:italic;font-size:12.5px;margin-top:2px}
+  .empty{padding:40px 28px;color:var(--muted)}
+  .banner{margin:0 28px;padding:8px 12px;border:1px dashed var(--line);border-radius:10px;
+          color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+  <header>
+    <h1>AI Research</h1>
+    <div class="meta" id="meta">loading…</div>
+  </header>
+  <div id="banner"></div>
+  <div class="rail" id="rail"></div>
+
+<script>
+const MAT = {high:"high materiality", medium:"medium materiality", low:"low materiality"};
+
+function citeify(text){
+  return (text||"").replace(/\[Report\s+\d+\]/g,
+    m => `<span class="cite">${m}</span>`);
+}
+function esc(s){return (s||"").replace(/[<>&]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;"}[c]));}
+
+function render(doc, sample){
+  const meta = document.getElementById("meta");
+  const when = doc.generated_at ? new Date(doc.generated_at).toLocaleString() : "—";
+  meta.textContent = `${(doc.themes||[]).length} themes · ${doc.report_count||0} reports · ${doc.model||""} · generated ${when}`;
+  if(sample){
+    document.getElementById("banner").innerHTML =
+      '<div class="banner">Showing bundled sample data. Run <code>python ingest.py</code> then <code>python synthesize.py</code> to generate live cards.</div>';
+  }
+  const rail = document.getElementById("rail");
+  rail.innerHTML = "";
+  for(const t of (doc.themes||[])){
+    const card = document.createElement("div");
+    card.className = "card";
+    const cos = (t.companies||[]).map(c => `
+      <div class="row">
+        <span class="nm">${esc(c.ticker || c.name)}</span>
+        <span class="pill ${c.stance}">${c.stance}</span>
+        <div>${esc(c.implication)}</div>
+        ${c.why_missed ? `<div class="why">Why missed: ${esc(c.why_missed)}</div>` : ""}
+      </div>`).join("");
+    card.innerHTML = `
+      <div class="tag mat-${t.materiality}"><b>${MAT[t.materiality]||t.materiality}</b>
+        &nbsp;·&nbsp;${(t.report_ids||[]).length} reports</div>
+      <div class="title">${esc(t.title)}</div>
+      <div class="synth">${citeify(esc(t.synthesis))}</div>
+      <div class="co">${cos}</div>`;
+    rail.appendChild(card);
+  }
+  if(!(doc.themes||[]).length){
+    rail.innerHTML = '<div class="empty">No themes yet.</div>';
+  }
+}
+
+async function load(){
+  // Prefer live cards.json; fall back to the bundled sample.
+  for(const [url, sample] of [["cards.json?v="+Date.now(), false],
+                              ["sample_cards.json", true]]){
+    try{
+      const r = await fetch(url, {cache:"no-store"});
+      if(r.ok){ render(await r.json(), sample); return; }
+    }catch(e){}
+  }
+  document.getElementById("meta").textContent = "No data found.";
+}
+load();
+</script>
+</body>
+</html>

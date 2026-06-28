@@ -1,0 +1,6 @@
+.env
+reports/
+# cards.json IS tracked — it's the published artifact the site serves.
+__pycache__/
+*.pyc
+.DS_Store
