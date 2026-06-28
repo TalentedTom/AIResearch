@@ -1,4 +1,4 @@
-# Serenity — Phase 1 deps
+# AI Research — Phase 1 deps
 anthropic>=0.49      # synthesis (Claude API)
 feedparser>=6.0      # Google News RSS ingest
 # requests is already available via the portfolio pipeline; urllib is used here.

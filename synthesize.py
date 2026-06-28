@@ -1,10 +1,10 @@
-"""Serenity — synthesis layer (Phase 1).
+"""AI Research — synthesis layer (Phase 1).
 
 Reads the recent report corpus, asks Claude (Opus 4.8) to cluster it into
 materiality-ranked themes with per-company implications and "why the market
 missed it" notes, and writes cards.json for the UI.
 
-Run:  python synthesize.py   (needs ANTHROPIC_API_KEY in serenity/.env)
+Run:  python synthesize.py   (needs ANTHROPIC_API_KEY in AIResearch/.env)
 """
 import json
 import sys
@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 
 import config
 
-SYSTEM = """You are Serenity, a private equity-research synthesis engine for an \
+SYSTEM = """You are AI Research, a private equity-research synthesis engine for an \
 investor focused on the AI-infrastructure and semiconductor supply chain. You \
 are given a corpus of dated research reports (news items, filings, and \
 management/executive commentary), each tagged [Report N].
@@ -93,7 +93,7 @@ def load_recent_reports(limit):
 
 def main():
     if not config.ANTHROPIC_API_KEY:
-        print("ERROR: ANTHROPIC_API_KEY not set. Add it to serenity/.env "
+        print("ERROR: ANTHROPIC_API_KEY not set. Add it to AIResearch/.env "
               "(see .env.example), then re-run.")
         sys.exit(1)
 

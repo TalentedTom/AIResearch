@@ -1,4 +1,4 @@
-"""Serenity — ingest layer (Phase 1).
+"""AI Research — ingest layer (Phase 1).
 
 Pulls fresh news for every watchlist name and appends new items to an
 append-only report log (reports/reports.jsonl), each with a monotonic integer
@@ -23,7 +23,7 @@ import feedparser
 
 import config
 
-UA = "Mozilla/5.0 (SerenityResearch/0.1; +local)"
+UA = "Mozilla/5.0 (AIResearch/0.1; +local)"
 
 
 def _strip_html(s: str) -> str:

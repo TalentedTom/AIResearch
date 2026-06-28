@@ -1,7 +1,7 @@
-"""Serenity — shared config + watchlist loader.
+"""AI Research — shared config + watchlist loader.
 
-Reads keys from serenity/.env (or the real environment). The watchlist is
-pulled straight from the portfolio dashboard's data.js so Serenity always
+Reads keys from AIResearch/.env (or the real environment). The watchlist is
+pulled straight from the portfolio dashboard's data.js so AI Research always
 tracks the same book.
 """
 import json
@@ -20,7 +20,7 @@ DATA_JS = ROOT.parent / "portfolio-viewer" / "data.js"
 
 
 def _load_dotenv():
-    """Minimal .env loader so keys can live in serenity/.env without exporting."""
+    """Minimal .env loader so keys can live in AIResearch/.env without exporting."""
     envf = ROOT / ".env"
     if not envf.exists():
         return
@@ -34,11 +34,11 @@ def _load_dotenv():
 
 _load_dotenv()
 
-MODEL = os.environ.get("SERENITY_MODEL", "claude-opus-4-8")
+MODEL = os.environ.get("AIRESEARCH_MODEL", "claude-opus-4-8")
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY")
 FMP_API_KEY = os.environ.get("FMP_API_KEY")          # optional: earnings-call transcripts
-NEWS_PER_TICKER = int(os.environ.get("SERENITY_NEWS_PER_TICKER", "4"))
-SYNTH_REPORT_LIMIT = int(os.environ.get("SERENITY_REPORT_LIMIT", "180"))
+NEWS_PER_TICKER = int(os.environ.get("AIRESEARCH_NEWS_PER_TICKER", "4"))
+SYNTH_REPORT_LIMIT = int(os.environ.get("AIRESEARCH_REPORT_LIMIT", "180"))
 
 
 def load_watchlist():
