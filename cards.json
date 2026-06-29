@@ -1,90 +1,418 @@
 {
-  "generated_at": "2026-06-28T18:05:00Z",
-  "model": "Claude Opus 4.8 (via Claude Code / Max)",
-  "report_count": 228,
+  "generated_at": "2026-06-29T13:55:00Z",
+  "model": "Claude (scheduled routine, Max)",
+  "report_count": 333,
   "themes": [
     {
-      "title": "Memory supercycle: record results, $100B deals, capex surge",
+      "title": "Memory supercycle collides with a $500B Korean capex wall and a revived price-fixing suit",
       "materiality": "high",
-      "report_ids": [9, 11, 12, 17, 18, 20, 29, 30, 32, 53, 55, 88, 89, 90, 91],
-      "synthesis": "The memory complex is in a confirmed up-cycle. Micron printed a record Q3 and disclosed ~$100B in customer deals [Report 29] [Report 32], and is being framed as cheap vs Nvidia on P/E [Report 30]. Samsung is readying a ~$648B AI buildout [Report 9], shipped next-gen AI memory samples on a +6% day [Report 12], and is paying memory staff large AI profit-share bonuses [Report 11] — a confidence breadcrumb. Samsung and SK Hynix are jointly lifting capex [Report 20], and SK Hynix is prepping a US listing HSBC values ~20% higher [Report 18]. Non-consensus angle: Macronix is quietly winning the cycle 'without AI' on NOR/NAND shortages and pricing [Report 89] [Report 88] [Report 90].",
+      "report_ids": [
+        213,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        240,
+        241,
+        242,
+        251,
+        254,
+        294
+      ],
+      "synthesis": "Memory is the loudest signal in the corpus. Korea is throwing state weight behind it: Samsung and SK Hynix anchor a ~$521-576B national AI-chip drive with two new fabs [Report 231][Report 232][Report 233][Report 234]. The sell-side is re-rating Micron as 'the next Nvidia' [Report 240][Report 241], and SK Hynix is openly signalling supply leadership that doubles as a warning to Micron [Report 235][Report 236][Report 237]. Two second-order effects the momentum crowd is underweighting: (1) the DRAM price-fixing suit against Samsung, SK Hynix and Micron has returned [Report 238][Report 242] - a legal/margin tail risk that grows precisely because pricing is so good right now; and (2) the same $500B+ Korean capex being cheered is the seed of the next oversupply cycle. NAND is the weaker cousin - SanDisk bulls are being warned the supercycle won't last [Report 251][Report 254]. AMD's MEXT acquisition to attack the memory-optimization problem hints hyperscalers want to do more with less DRAM/flash, a subtle demand-side risk [Report 294].",
       "companies": [
-        {"ticker": "MU", "name": "Micron", "stance": "bullish", "implication": "Record Q3 + ~$100B in customer deals; cheap vs Nvidia on P/E.", "why_missed": ""},
-        {"ticker": "005930.KS", "name": "Samsung Electronics", "stance": "bullish", "implication": "~$648B buildout; next-gen AI memory shipping; staff profit-share signals confidence.", "why_missed": "Conglomerate discount masks the memory-division leverage."},
-        {"ticker": "000660.KS", "name": "SK Hynix", "stance": "bullish", "implication": "Capex surge + US listing HSBC pegs ~20% above the $166 mark.", "why_missed": ""},
-        {"ticker": "SNDK", "name": "SanDisk", "stance": "bullish", "implication": "Target raised to ~$1912; rides the same NAND tightness.", "why_missed": "Higher cyclical risk than Micron if pricing rolls over [Report 53]."},
-        {"ticker": "2337.TW", "name": "Macronix", "stance": "bullish", "implication": "NOR/NAND shortage + pricing power; plans to ease 'severe shortages'.", "why_missed": "Market anchors on the 9th straight losing quarter [Report 91]; the shortage-driven pricing turn isn't in the numbers yet."}
+        {
+          "ticker": "MU",
+          "name": "Micron Technology",
+          "stance": "bullish",
+          "implication": "HBM/DRAM pricing and the 'next Nvidia' narrative drive a genuine re-rating, but watch margins as Korean capacity lands.",
+          "why_missed": "The revived DRAM price-fixing suit [Report 242] is a legal/margin tail the momentum thesis ignores."
+        },
+        {
+          "ticker": "000660.KS",
+          "name": "SK Hynix",
+          "stance": "bullish",
+          "implication": "HBM leadership and state-backed fab expansion put it ahead of Micron on the supply curve.",
+          "why_missed": "Its own 'warning to Micron' framing [Report 236] reveals confidence that the next capacity wave is theirs to set."
+        },
+        {
+          "ticker": "005930.KS",
+          "name": "Samsung Electronics",
+          "stance": "bullish",
+          "implication": "Anchor of Korea's $500B+ AI-chip drive; scale and balance sheet let it weather a price-fixing overhang.",
+          "why_missed": "Same antitrust exposure [Report 238] but more diversified, so the suit is mispriced as a pure-memory risk."
+        },
+        {
+          "ticker": "SNDK",
+          "name": "SanDisk Corp",
+          "stance": "neutral",
+          "implication": "Rides the cycle but NAND economics are weaker and shorter-lived than DRAM.",
+          "why_missed": "Multiple pieces explicitly caution the supercycle won't last as long as bulls hope [Report 251]."
+        },
+        {
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices",
+          "stance": "neutral",
+          "implication": "MEXT buy targets memory-optimization, a quiet demand-side hedge against ever-rising HBM bills.",
+          "why_missed": "Framed as an AMD story; the real tell is hyperscalers wanting to economize on memory [Report 294]."
+        }
+      ]
+    },
+    {
+      "title": "AI optics & co-packaged optics: order flow is industrializing, but the re-rating got ahead of itself",
+      "materiality": "high",
+      "report_ids": [
+        205,
+        206,
+        243,
+        247,
+        262,
+        263,
+        264,
+        265,
+        274,
+        275,
+        276,
+        284,
+        285,
+        286,
+        287,
+        312
+      ],
+      "synthesis": "The optical-interconnect supply chain shows the clearest 'orders are real' evidence in the corpus. SCHMID booked >EUR26M of fresh intake driven by AI-infra optical modules and advanced PCBs [Report 205][Report 206]; AAOI lays out a credible path to billions on capacity+demand [Report 243]. The forward-looking tell is co-packaged optics moving from samples to capex: Foxconn unit ShunSin confirmed a TSMC COUPE partnership with NT$5B capex for CPO and OCS [Report 247], and Semtech bought HieFo for $34M right after Nvidia's photonics investments [Report 312]. Coherent keeps screening as high-growth and is building CHIPS-backed Texas photonics capacity [Report 274][Report 276]. The counter-signal: valuations are stretched - Lumentum sank ~25% after a 1,400%+ run [Report 263], and Credo features on 'spending risks rise' watchlists [Report 287]. The opportunity is timing entries into a secular winner, not doubting the demand.",
+      "companies": [
+        {
+          "ticker": "COHR",
+          "name": "Coherent Corp",
+          "stance": "bullish",
+          "implication": "Momentum + CHIPS-backed Texas photonics capacity make it a core CPO/transceiver compounder.",
+          "why_missed": "Added to Russell 1000 Growth [Report 275] adds passive bid on top of fundamentals."
+        },
+        {
+          "ticker": "6451.TW",
+          "name": "ShunSin Technology",
+          "stance": "bullish",
+          "implication": "TSMC COUPE partnership + NT$5B CPO/OCS capex make it a direct co-packaged-optics industrialization play.",
+          "why_missed": "Buried in DigiTimes [Report 247]; the market tracks TSMC, not its packaging affiliate."
+        },
+        {
+          "ticker": "SMTC",
+          "name": "Semtech Corporation",
+          "stance": "bullish",
+          "implication": "HieFo buy positions it in photonics adjacency to Nvidia's investments.",
+          "why_missed": "CTO sold $935K of stock [Report 192] just before the M&A - a mixed insider breadcrumb against the bull case."
+        },
+        {
+          "ticker": "LITE",
+          "name": "Lumentum Holdings",
+          "stance": "neutral",
+          "implication": "Secular winner, but the chart is volatile after a parabolic run.",
+          "why_missed": "-25% drawdown after +1,400% [Report 263] is the market mistaking great demand for a good entry."
+        },
+        {
+          "ticker": "CRDO",
+          "name": "Credo Technology",
+          "stance": "neutral",
+          "implication": "AEC/connectivity demand intact, but valuation sits in the 'spending risk' bucket.",
+          "why_missed": "Neocloud/SpaceX demand-shift optionality [Report 284] is under-modeled relative to the valuation worry."
+        },
+        {
+          "ticker": "AAOI",
+          "name": "Applied Optoelectronics",
+          "stance": "bullish",
+          "implication": "Capacity + demand point to a credible path to billions in revenue.",
+          "why_missed": "Small-cap with a checkered history, so the capacity ramp [Report 243] is discounted."
+        },
+        {
+          "ticker": "SHMD",
+          "name": "SCHMID Group",
+          "stance": "bullish",
+          "implication": "Order intake driven explicitly by AI-infra optical/PCB demand is hard evidence of real bookings.",
+          "why_missed": "Tiny float and thin coverage mean the >EUR26M intake [Report 205] barely registers."
+        }
+      ]
+    },
+    {
+      "title": "Custom silicon & the hyperscaler ASIC tilt: Broadcom, Marvell and Arm reposition",
+      "materiality": "high",
+      "report_ids": [
+        212,
+        215,
+        268,
+        271,
+        273,
+        296,
+        325,
+        326
+      ],
+      "synthesis": "The custom-accelerator supply chain is reshaping around hyperscaler in-house silicon. Broadcom quietly became OpenAI's preferred choice for AI inference [Report 268], cementing its ASIC franchise. The most overlooked breadcrumb: Amazon is exploring external Trainium sales, which puts Marvell - a key design partner - 'in focus' [Report 296]; that is double-edged, adding volume but risking commoditization of Marvell's bespoke advantage. Arm is pushing up-stack to be a full-stack AI infrastructure provider [Report 212] and expanded its agentic-AI CPU ecosystem with Oracle Cloud [Report 325], earning a TD Cowen PT raise [Report 326]. Nvidia keeps widening its moat via access/ecosystem deals (Firmus) and autonomous-AI-for-telecom [Report 271][Report 273].",
+      "companies": [
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom Inc",
+          "stance": "bullish",
+          "implication": "OpenAI inference win validates the custom-ASIC franchise as the #2 AI-compute platform.",
+          "why_missed": "Reported as 'quiet' [Report 268] - the inference design win matters more than the headline tender-offer news."
+        },
+        {
+          "ticker": "MRVL",
+          "name": "Marvell Technology",
+          "stance": "neutral",
+          "implication": "Trainium/custom-silicon volumes rise, but external Trainium sales could erode bespoke pricing power.",
+          "why_missed": "New CFO sold stock just before the AI rout [Report 160] and the stock dropped from Russell 1000 Value [Report 295] - two negative breadcrumbs under the bullish PT noise."
+        },
+        {
+          "ticker": "ARM",
+          "name": "Arm Holdings",
+          "stance": "bullish",
+          "implication": "Full-stack ambition + Oracle agentic-AI ecosystem expand royalty surface beyond mobile.",
+          "why_missed": "The Oracle Cloud ecosystem win [Report 325] is the substance behind the PT raise, not just sentiment."
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "stance": "bullish",
+          "implication": "Access deals (Firmus) and telecom-autonomy expand the platform even as the stock flirts with a bear market.",
+          "why_missed": "Near-bear-market headlines [Report 272] mask continued ecosystem land-grab [Report 273]."
+        }
       ]
     },
     {
       "title": "Glass substrates & advanced packaging go mainstream",
       "materiality": "high",
-      "report_ids": [6, 8, 141, 142, 149, 151, 198, 199],
-      "synthesis": "An organic-to-glass shift in advanced packaging is becoming investable. LPKF's LIDE glass-via process is driving an AI re-rate [Report 6] [Report 8]. Corning hit a record on an AWS AI deal [Report 199] and is partnering with BOE on glass-based packaging [Report 149]. But the breadcrumb cuts both ways: BOE management explicitly said glass substrates 'will not have a material impact on earnings' near-term and denied NVIDIA cooperation [Report 151] — a caution the bullish partnership headline obscures. In hybrid bonding, BESI is lifting its AI-packaging growth target [Report 141], with Lam Research reportedly eyeing it [Report 142].",
+      "report_ids": [
+        197,
+        198,
+        199,
+        200,
+        288,
+        314,
+        317,
+        164,
+        166
+      ],
+      "synthesis": "Packaging and substrate materials are being re-rated as front-line AI beneficiaries. Corning hit a record ~$217 on an AWS AI deal, with sources flagging a ~59% return potential and double-digit single-day surges [Report 199][Report 200][Report 314][Report 198]. BE Semiconductor (BESI) - the hybrid-bonding tool leader - got a Fitch outlook upgrade to positive [Report 288], a credit-market endorsement of the advanced-packaging ramp. JCET continues to scale OSAT/packaging capacity through placements and acquisitions [Report 164][Report 166]. The through-line: as transistor scaling slows, value migrates to glass substrates, optical glass, and hybrid bonding.",
       "companies": [
-        {"ticker": "LPK.DE", "name": "LPKF Laser & Electronics", "stance": "bullish", "implication": "LIDE glass-via is the pure-play on the glass-substrate transition.", "why_missed": ""},
-        {"ticker": "GLW", "name": "Corning", "stance": "bullish", "implication": "Record high on an AWS AI deal; glass-packaging tie-up with BOE.", "why_missed": ""},
-        {"ticker": "000725.SZ", "name": "BOE Technology", "stance": "neutral", "implication": "Corning glass-packaging partner — but capped its own near-term upside.", "why_missed": "The partnership headline [Report 149] reads bullish; management said no material earnings impact and denied an NVIDIA tie [Report 151]."},
-        {"ticker": "BESI.AS", "name": "BE Semiconductor", "stance": "bullish", "implication": "Hybrid-bonding AI-packaging target raised; potential M&A target.", "why_missed": "Lam Research's reported interest [Report 142] is under-priced optionality."}
+        {
+          "ticker": "GLW",
+          "name": "Corning",
+          "stance": "bullish",
+          "implication": "AWS AI deal turns Corning into a direct datacenter-optical and glass-substrate AI play, not just a legacy materials name.",
+          "why_missed": "The market still files Corning under Gorilla Glass; the AWS deal [Report 199] reframes it as AI infrastructure."
+        },
+        {
+          "ticker": "BESI.AS",
+          "name": "BE Semiconductor Industries",
+          "stance": "bullish",
+          "implication": "Hybrid-bonding tool monopoly is the pick-and-shovel of advanced packaging; Fitch's positive outlook validates the cycle.",
+          "why_missed": "A credit-rating outlook change [Report 288] is a slow-moving signal equity momentum traders overlook."
+        },
+        {
+          "ticker": "600584.SH",
+          "name": "JCET Group",
+          "stance": "neutral",
+          "implication": "China's largest OSAT scales packaging capacity, but geopolitical and pricing pressures cap the re-rating.",
+          "why_missed": "Capacity moves are reported in Chinese filings [Report 167] that Western screens miss."
+        }
       ]
     },
     {
-      "title": "AI datacenter optics: order flow vs a valuation reckoning",
+      "title": "The AI power, SiC & thermal bottleneck",
       "materiality": "high",
-      "report_ids": [33, 35, 36, 70, 72, 96, 98, 99, 136, 138],
-      "synthesis": "Optical names sold off together — AAOI -13%, Coherent -9%, Lumentum -8% — in what one outlet called an 'optics valuation reckoning' [Report 36]. Yet the order flow underneath stayed strong: AAOI landed a Mediacom DOCSIS 4.0 role and expanded AI capacity [Report 33] on robust results and major orders [Report 35]; Coherent secured a CHIPS Act LOI up to $50M [Report 99] and is positioning as the 'post-electrical' datacenter architect [Report 96]. The read: the pullback looks like valuation/positioning, not demand. Credo's momentum is cooling on valuation [Report 138] even as Stifel stays bullish [Report 136].",
+      "report_ids": [
+        172,
+        175,
+        270,
+        289,
+        290,
+        291,
+        292,
+        168,
+        170,
+        225,
+        226,
+        227,
+        228,
+        304,
+        305,
+        306,
+        331,
+        332,
+        333
+      ],
+      "synthesis": "Power delivery and heat removal are emerging as the binding constraint on AI datacenters, and the corpus reflects a scramble for exposure. Vicor is being repriced as a higher-stakes bet on AI power conversion [Report 172][Report 175]; NN Inc landed significant new awards for Nvidia liquid-cooled products [Report 270]. On generation, Bloom Energy's fuel-cell datacenter thesis is intact but the stock plunged ~18% on a single day [Report 289][Report 292], and Energy Vault is pivoting to geographic expansion and long-term storage [Report 168][Report 170]. The most striking power-semi move is Wolfspeed: it dropped its luxury-automaker lawsuit, surged 254% YTD, unveiled the industry's lowest RDS(on) SiC MOSFETs, and is expanding into datacenter [Report 225][Report 226][Report 227][Report 331][Report 333] - a SiC turnaround now levered to AI power, not just EVs. STMicro got Barclays and Mizuho upgrades on a margin/transformation outlook [Report 304][Report 305][Report 306].",
       "companies": [
-        {"ticker": "AAOI", "name": "Applied Optoelectronics", "stance": "bullish", "implication": "Mediacom DOCSIS 4.0 win + AI capacity expansion; orders still rising.", "why_missed": "The -13% drop [Report 36] was a group selloff, not company-specific — orders [Report 33] [Report 35] kept climbing."},
-        {"ticker": "COHR", "name": "Coherent", "stance": "bullish", "implication": "CHIPS Act LOI (up to $50M) + 'post-electrical' datacenter positioning.", "why_missed": ""},
-        {"ticker": "LITE", "name": "Lumentum", "stance": "neutral", "implication": "Caught in the AI optics selloff; demand thesis intact.", "why_missed": ""},
-        {"ticker": "CRDO", "name": "Credo Technology", "stance": "neutral", "implication": "Stifel bullish, but growth momentum is cooling vs valuation.", "why_missed": ""}
+        {
+          "ticker": "VICR",
+          "name": "Vicor Corporation",
+          "stance": "bullish",
+          "implication": "Power-conversion density is a direct lever on rack-level AI power budgets.",
+          "why_missed": "Framed as 'higher-stakes' [Report 172] - the risk framing obscures that power conversion is now a gating technology."
+        },
+        {
+          "ticker": "WOLF",
+          "name": "Wolfspeed",
+          "stance": "bullish",
+          "implication": "SiC turnaround re-levered from EVs to AI datacenter power; lowest-RDS(on) MOSFETs restore a tech edge.",
+          "why_missed": "Post-restructuring stigma means a 254% YTD move and datacenter pivot [Report 226][Report 331] are still doubted."
+        },
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy",
+          "stance": "neutral",
+          "implication": "Fuel cells solve datacenter on-site power, but the stock is volatile and richly valued.",
+          "why_missed": "An 18% single-day plunge [Report 289] is a warning that the power-for-AI trade is crowded, not broken."
+        },
+        {
+          "ticker": "NRGV",
+          "name": "Energy Vault Holdings",
+          "stance": "neutral",
+          "implication": "Storage + geographic expansion give optionality on grid-constrained datacenter siting.",
+          "why_missed": "CEO's 3.9M option grant [Report 168] signals board conviction ahead of the expansion push."
+        },
+        {
+          "ticker": "STM",
+          "name": "STMicroelectronics",
+          "stance": "bullish",
+          "implication": "Margin/transformation re-rating with dual sell-side upgrades; cloud-AI infrastructure positioning.",
+          "why_missed": "Barclays' upgrade is only to Equalweight [Report 306] - the turnaround is early and under-owned."
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "stance": "bullish",
+          "implication": "Liquid-cooling supply awards confirm thermal density is now a designed-in spec, pulling the whole cooling chain.",
+          "why_missed": "The NN liquid-cooling award [Report 270] is a supplier-side tell about Nvidia's rack roadmap."
+        }
       ]
     },
     {
-      "title": "Custom AI silicon: OpenAI tilts to Broadcom; Arm goes full-stack",
-      "materiality": "high",
-      "report_ids": [84, 85, 86, 87, 160, 163, 212, 214],
-      "synthesis": "OpenAI and Broadcom unveiled the 'Jalapeño' AI inference accelerator [Report 85] [Report 87], and Broadcom is reportedly OpenAI's preferred inference partner [Report 86] — a structural pull toward custom silicon over merchant GPUs. Arm is pushing to become a 'full-stack AI infrastructure provider' [Report 212], though it dragged the Nasdaq lower on the week [Report 214]. Watch Marvell: a 'quiet gross-margin reality check' flags a valuation gap versus Broadcom [Report 163], and the new CFO sold stock just before the AI rout [Report 160].",
-      "companies": [
-        {"ticker": "AVGO", "name": "Broadcom", "stance": "bullish", "implication": "OpenAI's preferred inference partner; 'Jalapeño' accelerator launch.", "why_missed": ""},
-        {"ticker": "ARM", "name": "Arm Holdings", "stance": "bullish", "implication": "Moving up the stack from IP to full-stack AI infrastructure.", "why_missed": ""},
-        {"ticker": "MRVL", "name": "Marvell", "stance": "bearish", "implication": "Custom-silicon peer of Broadcom — but weaker margins.", "why_missed": "Market lumps it with AVGO; the gross-margin gap [Report 163] and the CFO selling before the rout [Report 160] are tells."}
-      ]
-    },
-    {
-      "title": "Counter-drone & defense optics become a portfolio theme",
+      "title": "Defense, counter-drone & space optics consolidate into a portfolio sleeve",
       "materiality": "medium",
-      "report_ids": [101, 103, 120, 122, 123, 152, 218, 221, 222],
-      "synthesis": "Counter-drone demand is surfacing across several holdings at once, largely Europe-led. Electro Optic Systems is nearing a 300-kW laser contract and eyeing Navy business [Report 120], with Germany enquiring about its counter-drone systems [Report 122] and France funding an AI drone-defense hub [Report 123]. AEVEX is leaning into loitering munitions [Report 103] ('drones in every major conflict' [Report 101]); Ouster hit a 52-week high on a counter-drone partnership with ARGUS [Report 218]. In space-adjacent names, Planet Labs' Google partnership is a swing factor [Report 221] but shares plunged post-earnings [Report 222].",
+      "report_ids": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        229,
+        259,
+        260,
+        277,
+        279,
+        280,
+        328,
+        329
+      ],
+      "synthesis": "A distinct defense/space-optics cluster is forming around AI-enabled sensing. Ouster hit a 52-week high on a counter-drone partnership (ARGUS) and is scaling Rev8 lidar manufacturing [Report 218][Report 219][Report 328]. Electro Optic Systems is pitching 'human-on-the-loop against drone swarms' and investing in a French engineering hub [Report 279][Report 280]. Sivers landed an $8.2M Army/Navy satellite-link chip deal [Report 229], and Filtronic is the SpaceX-backed name now down ~53% from its May high - a possible value entry [Report 259][Report 260]. AEVEX demoed autonomy with Applied Intuition for the U.S. Army [Report 277]. The space-data side is choppier: Planet Labs has a Google partnership unlocking a 'massive new space opportunity' but plunged on its earnings call, and space stocks fell ~23% in a month even as operational momentum builds [Report 221][Report 222][Report 224][Report 329].",
       "companies": [
-        {"ticker": "EOS.AX", "name": "Electro Optic Systems", "stance": "bullish", "implication": "300-kW laser + EU counter-drone enquiries (Germany, France).", "why_missed": "These names are priced as unrelated single-stocks; the EU counter-drone budget cycle [Report 122] [Report 123] is a shared driver."},
-        {"ticker": "AVEX", "name": "AEVEX Aerospace", "stance": "bullish", "implication": "Loitering munitions into a structurally rising defense-drone budget.", "why_missed": ""},
-        {"ticker": "OUST", "name": "Ouster", "stance": "bullish", "implication": "52-week high on the ARGUS counter-drone partnership.", "why_missed": ""},
-        {"ticker": "PL", "name": "Planet Labs", "stance": "neutral", "implication": "Google partnership optionality vs a post-earnings plunge.", "why_missed": "The Google-deal upside [Report 221] is masked by the earnings selloff [Report 222]."}
+        {
+          "ticker": "OUST",
+          "name": "Ouster Inc",
+          "stance": "bullish",
+          "implication": "Counter-drone (ARGUS) + Rev8 manufacturing scale-up turn lidar into a dual-use defense growth story.",
+          "why_missed": "The Benchmark Electronics manufacturing deal [Report 219] is a quiet capacity tell behind the 52-week high."
+        },
+        {
+          "ticker": "EOS.AX",
+          "name": "Electro Optic Systems",
+          "stance": "bullish",
+          "implication": "Counter-drone-swarm directed-energy positioning aligns with surging C-UAS demand.",
+          "why_missed": "Australian listing keeps the 'human-on-the-loop' swarm-defense narrative [Report 279] off U.S. screens."
+        },
+        {
+          "ticker": "SIVE.ST",
+          "name": "Sivers Semiconductors",
+          "stance": "bullish",
+          "implication": "Army/Navy satellite-link chip win validates defense-grade photonics/RF revenue.",
+          "why_missed": "An $8.2M deal [Report 229] is small but a proof-point for a micro-cap's defense pivot."
+        },
+        {
+          "ticker": "PL",
+          "name": "Planet Labs",
+          "stance": "neutral",
+          "implication": "Google partnership is a real catalyst, but post-earnings volatility and sector drawdown cloud timing.",
+          "why_missed": "Google deal upside [Report 221] is colliding with a 23% space-sector drawdown [Report 224] - dislocation, not deterioration."
+        },
+        {
+          "ticker": "FTC.L",
+          "name": "Filtronic PLC",
+          "stance": "neutral",
+          "implication": "SpaceX-backed RF name down ~53% from May could be a contrarian entry if SpaceX demand holds.",
+          "why_missed": "The drawdown framing [Report 259] obscures the intact SpaceX relationship."
+        }
       ]
     },
     {
-      "title": "China supply-chain names rush to Hong Kong; talent crackdown brews",
+      "title": "Capital-markets plumbing: HK listing rush and Russell reconstitution drive non-fundamental flows",
       "materiality": "medium",
-      "report_ids": [109, 111, 129, 130, 131, 164, 166, 193, 195, 216],
-      "synthesis": "A cluster of Chinese AI-supply-chain names is raising capital in Hong Kong: Chaozhou Three-Circle targets a ~$1B HK listing [Report 193] [Report 195], GigaDevice is listing in HK [Report 129] (and shipped an MCU aimed at optical modules [Report 130]), and Dongshan Precision plans a ~$1B HK IPO [Report 216]. JCET completed a RMB 5B placement [Report 164] and bought ADI's Singapore test facility [Report 166] — globalization via M&A. The under-noticed risk: a talent-/tech-poaching crackdown — NAURA saw a senior-management resignation [Report 109] and 30 locations were raided in a poaching probe [Report 111]; GigaDevice was also raided [Report 131].",
+      "report_ids": [
+        193,
+        195,
+        196,
+        216,
+        211,
+        297,
+        298,
+        299,
+        300,
+        303,
+        311,
+        324,
+        330,
+        282
+      ],
+      "synthesis": "Two flow-driven, second-order effects are reshaping ownership independent of fundamentals. First, Chinese AI-supply-chain names are racing to Hong Kong to monetize the AI capex theme: Chaozhou Three-Circle is targeting a ~$1B HK listing [Report 193][Report 195][Report 196], Dongshan Precision plans a ~$1B HK IPO [Report 216], and Kingboard Laminates is placing shares [Report 211] - a wave of supply that could pressure regional peers' valuations even as it signals demand. Second, the June Russell reconstitution forced large mechanical flows: Energy Vault was added to the Russell 2000 [Report 297][Report 298][Report 300], while Vicor, Semtech and Astera Labs were dropped from various Russell indices [Report 303][Report 311][Report 324] and Planet Labs left the Russell 2000 [Report 330]. These index moves create temporary price pressure the market often misreads as fundamental. Separately, GigaDevice surfaced as a key supplier in China's humanoid-robot push [Report 282].",
       "companies": [
-        {"ticker": "300408.SZ", "name": "Three-Circle Group", "stance": "bullish", "implication": "~$1B HK listing opens global capital access.", "why_missed": ""},
-        {"ticker": "603986.SH", "name": "GigaDevice", "stance": "bullish", "implication": "HK listing + an MCU targeted at optical modules.", "why_missed": ""},
-        {"ticker": "002384.SZ", "name": "Dongshan Precision", "stance": "neutral", "implication": "~$1B HK IPO planned; execution/timing unproven.", "why_missed": ""},
-        {"ticker": "600584.SH", "name": "JCET Group", "stance": "bullish", "implication": "RMB 5B raise + ADI Singapore test-facility buy = globalization.", "why_missed": ""},
-        {"ticker": "002371.SZ", "name": "NAURA", "stance": "bearish", "implication": "Senior-management exit amid a talent-poaching probe.", "why_missed": "IPO-wave enthusiasm drowns out the governance/operational risk from the raids [Report 111] [Report 131]."}
-      ]
-    },
-    {
-      "title": "The AI power & electrical bottleneck",
-      "materiality": "medium",
-      "report_ids": [116, 144, 147, 172],
-      "synthesis": "Power delivery is emerging as the next datacenter constraint. Vicor is increasingly framed as a 'higher-stakes bet on AI power conversion' [Report 172]. Bloom Energy could be worth far more on an expanded Oracle deal [Report 147] but fell as 'AI power hype cools' amid new competition [Report 144]. Hammond Power Solutions' transformer demand is strong enough that the valuation premium looks justified [Report 116].",
-      "companies": [
-        {"ticker": "VICR", "name": "Vicor", "stance": "bullish", "implication": "Leveraged play on AI power-conversion density.", "why_missed": ""},
-        {"ticker": "BE", "name": "Bloom Energy", "stance": "neutral", "implication": "Expanded Oracle deal vs a cooling 'AI power' narrative.", "why_missed": "The Oracle expansion [Report 147] is real but got lost in the hype-cooling story [Report 144]."},
-        {"ticker": "HPS-A.TO", "name": "Hammond Power Solutions", "stance": "bullish", "implication": "Transformer demand justifies the premium multiple.", "why_missed": ""}
+        {
+          "ticker": "300408.SZ",
+          "name": "Three-Circle Group",
+          "stance": "neutral",
+          "implication": "$1B HK listing taps AI/MLCC demand but adds float that can cap the re-rating.",
+          "why_missed": "A capital-raise is bullish on demand yet dilutive on price - the market reads only the first half [Report 193]."
+        },
+        {
+          "ticker": "002384.SZ",
+          "name": "Dongshan Precision",
+          "stance": "neutral",
+          "implication": "~$1B HK IPO funds AI-PCB/packaging expansion; watch dilution timing.",
+          "why_missed": "IPO plans in Moomoo filings [Report 216] precede the Western-coverage catch-up."
+        },
+        {
+          "ticker": "NRGV",
+          "name": "Energy Vault Holdings",
+          "stance": "bullish",
+          "implication": "Russell 2000 addition forces passive buying, a mechanical tailwind layered on the storage thesis.",
+          "why_missed": "Index inclusion [Report 298] is a known-date passive bid that discretionary investors discount."
+        },
+        {
+          "ticker": "VICR",
+          "name": "Vicor Corporation",
+          "stance": "neutral",
+          "implication": "Russell defensive-index drop creates passive selling pressure unrelated to the AI-power thesis.",
+          "why_missed": "The index drop [Report 303] is mechanical - a potential dislocation buy, not a fundamental downgrade."
+        },
+        {
+          "ticker": "ALAB",
+          "name": "Astera Labs",
+          "stance": "neutral",
+          "implication": "Russell 2500 removal pressures the stock even as Stifel raises its PT.",
+          "why_missed": "Sell-side PT raises [Report 321] and index removal [Report 324] are pulling in opposite directions - flow vs fundamentals."
+        },
+        {
+          "ticker": "603986.SH",
+          "name": "GigaDevice",
+          "stance": "bullish",
+          "implication": "Embedded as a supplier in China's humanoid-robot supply chain, a new demand vector beyond memory/MCU.",
+          "why_missed": "The robot-supplier angle [Report 282] is buried in a Chinese-media feature."
+        }
       ]
     }
   ]
